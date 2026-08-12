@@ -1,0 +1,121 @@
+/* ── State boxes (loading / empty / error) ── */
+
+.stateBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  gap: 10px;
+  min-height: 120px;
+}
+
+.stateText {
+  font-size: 13px;
+  color: #8896aa;
+}
+
+/* Spinner */
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #e3e8f0;
+  border-top-color: #2450c8;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Empty */
+
+.emptyIcon {
+  font-size: 28px;
+  color: #cdd6e4;
+  font-weight: 300;
+}
+
+/* Error */
+
+.errorIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fef2f2;
+  color: #c2413b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.traceId {
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 11px;
+  color: #aab6c8;
+  word-break: break-all;
+  max-width: 100%;
+}
+
+.retryBtn {
+  margin-top: 4px;
+  padding: 5px 16px;
+  border: 1px solid #dde3ec;
+  border-radius: 6px;
+  background: #fff;
+  color: #3d4f66;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.retryBtn:hover {
+  background: #f5f8fd;
+}
+
+/* ── Status badges ── */
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.badgeQueued {
+  background: #eef1f6;
+  color: #5b6b82;
+}
+
+.badgeRunning {
+  background: #e8eefc;
+  color: #2450c8;
+}
+
+.badgeSucceeded {
+  background: #e6f5ee;
+  color: #1a9e6e;
+}
+
+.badgeFailed {
+  background: #fef2f2;
+  color: #c2413b;
+}
+
+.badgeCancelled {
+  background: #fef9e7;
+  color: #b7950b;
+}
+
+.badgeTimeout {
+  background: #fdf3f2;
+  color: #c2413b;
+}

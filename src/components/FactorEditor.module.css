@@ -1,0 +1,171 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(360px, 1.1fr) minmax(320px, 0.9fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #e3e8f0;
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.panelHeader h2 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: #16233a;
+}
+
+.panelHeader p {
+  margin: 0;
+  color: #5b6b82;
+  font-size: 12px;
+}
+
+.badge {
+  border: 1px solid #dbe4f4;
+  border-radius: 999px;
+  padding: 3px 8px;
+  color: #46607f;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #3d4f66;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea {
+  border: 1px solid #d7deea;
+  border-radius: 6px;
+  padding: 9px 10px;
+  color: #16233a;
+  font: inherit;
+  resize: vertical;
+}
+
+.codeEditor {
+  width: 100%;
+  border: 1px solid #d7deea;
+  border-radius: 6px;
+  min-height: 304px;
+  padding: 10px 12px;
+  background: #f7f9fc;
+  color: #16233a;
+  font-family: "IBM Plex Mono", Consolas, monospace;
+  font-size: 12px;
+  line-height: 19px;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  height: 32px;
+  border: 1px solid #d7deea;
+  border-radius: 6px;
+  background: #fff;
+  color: #263a55;
+  padding: 0 12px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+}
+
+.actions button:first-child {
+  background: #2450c8;
+  border-color: #2450c8;
+  color: #fff;
+}
+
+.actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.statusLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #46607f;
+  font-size: 12px;
+}
+
+.statusLine span {
+  border: 1px solid #e3e8f0;
+  border-radius: 999px;
+  padding: 4px 8px;
+}
+
+.signalChart {
+  border: 1px solid #e3e8f0;
+  border-radius: 6px;
+  min-height: 120px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.empty {
+  color: #8896aa;
+  font-size: 12px;
+}
+
+.signalRow,
+.factorItem {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 10px;
+  align-items: center;
+  color: #3d4f66;
+  font-size: 12px;
+}
+
+.signalRow strong {
+  color: #166534;
+}
+
+.factorList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.factorItem {
+  grid-template-columns: 1fr auto;
+  border-top: 1px solid #eef1f6;
+  padding-top: 6px;
+}
+
+.factorItem code {
+  color: #6b7b93;
+}
+
+@media (max-width: 960px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}

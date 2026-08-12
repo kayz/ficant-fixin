@@ -1,0 +1,234 @@
+.form {
+  background: #fff;
+  border: 1px solid #e3e8f0;
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #16233a;
+  margin: 0;
+}
+
+/* ── Template chips ── */
+
+.templateRow {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.templateChip {
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid #dde3ec;
+  background: #fff;
+  font-size: 12px;
+  color: #5b6b82;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.templateChip:hover {
+  border-color: #b9c8ea;
+  background: #f5f8fd;
+}
+
+.templateChipActive {
+  background: #e8eefc;
+  border-color: #2450c8;
+  color: #2450c8;
+  font-weight: 600;
+}
+
+/* ── Fields ── */
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.fieldset {
+  border: 1px solid #eef1f6;
+  border-radius: 6px;
+  padding: 12px 14px;
+  margin: 0 0 12px;
+}
+
+.legend {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5b6b82;
+  padding: 0 6px;
+}
+
+.label {
+  display: block;
+  font-size: 12px;
+  color: #5b6b82;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.input {
+  width: 100%;
+  height: 32px;
+  border: 1px solid #dde3ec;
+  border-radius: 6px;
+  padding: 0 10px;
+  font-size: 12.5px;
+  color: #1e2a3a;
+  background: #f7f9fc;
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.input:focus {
+  border-color: #2450c8;
+  box-shadow: 0 0 0 2px rgba(36, 80, 200, 0.08);
+}
+
+.select {
+  width: 100%;
+  height: 32px;
+  border: 1px solid #dde3ec;
+  border-radius: 6px;
+  padding: 0 8px;
+  font-size: 12.5px;
+  color: #1e2a3a;
+  background: #f7f9fc;
+  outline: none;
+  cursor: pointer;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.textarea {
+  width: 100%;
+  border: 1px solid #dde3ec;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: #1e2a3a;
+  background: #f7f9fc;
+  outline: none;
+  resize: vertical;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  box-sizing: border-box;
+}
+
+.textarea:focus {
+  border-color: #2450c8;
+}
+
+.rangeWarning {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border: 1px solid #fed7aa;
+  border-radius: 6px;
+  background: #fff7ed;
+  color: #9a3412;
+  font-size: 12px;
+}
+
+/* ── Grids ── */
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+/* ── Universe mode toggle ── */
+
+.modeToggle {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.toggleBtn {
+  padding: 3px 12px;
+  border-radius: 5px;
+  border: 1px solid #dde3ec;
+  background: #fff;
+  font-size: 12px;
+  color: #5b6b82;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.toggleBtn:hover {
+  background: #f5f8fd;
+}
+
+.toggleBtnActive {
+  background: #e8eefc;
+  border-color: #2450c8;
+  color: #2450c8;
+  font-weight: 600;
+}
+
+/* ── Error ── */
+
+.formError {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #c2413b;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.readonlyNote {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #9a3412;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+/* ── Submit ── */
+
+.submitBtn {
+  width: 100%;
+  height: 38px;
+  border: none;
+  border-radius: 6px;
+  background: #2450c8;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.submitBtn:hover {
+  background: #1d43ab;
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

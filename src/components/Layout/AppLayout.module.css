@@ -1,0 +1,22 @@
+.shell {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  font-family: "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  color: #1e2a3a;
+  background: #eef1f5;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.content {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+}

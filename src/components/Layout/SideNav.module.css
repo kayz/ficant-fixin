@@ -1,0 +1,104 @@
+.nav {
+  width: 196px;
+  background: #ffffff;
+  border-right: 1px solid #e3e8f0;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.brand {
+  padding: 16px 18px;
+  border-bottom: 1px solid #eef1f6;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.logo {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #2450c8;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  flex-shrink: 0;
+}
+
+.brandName {
+  font-weight: 700;
+  font-size: 15px;
+  color: #16233a;
+  letter-spacing: 0.5px;
+}
+
+.items {
+  padding: 10px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  overflow: auto;
+}
+
+.item {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  color: #3d4f66;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.15s;
+  background: transparent;
+  font-family: inherit;
+  text-align: left;
+}
+
+.item:hover {
+  background: #f1f4fa;
+}
+
+.item:focus-visible {
+  outline: 2px solid rgba(36, 80, 200, 0.3);
+  outline-offset: 1px;
+}
+
+.itemActive {
+  background: #e8eefc;
+  color: #2450c8;
+  font-weight: 600;
+}
+
+.activeDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2450c8;
+  flex-shrink: 0;
+}
+
+.footer {
+  padding: 12px 18px;
+  border-top: 1px solid #eef1f6;
+  font-size: 11px;
+  color: #8896aa;
+  line-height: 1.6;
+}
+
+.tenant {
+  font-weight: 500;
+}
+
+.role {
+  color: #aab6c8;
+}

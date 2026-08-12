@@ -1,0 +1,95 @@
+.panel {
+  background: #fff;
+  border: 1px solid #e3e8f0;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5b6b82;
+  margin: 0 0 10px;
+}
+
+.taskCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.taskHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.taskId {
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 12px;
+  color: #3d4f66;
+  word-break: break-all;
+}
+
+/* ── Progress ── */
+
+.progressTrack {
+  height: 6px;
+  background: #eef1f6;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #2450c8;
+  border-radius: 3px;
+  transition: width 0.8s ease;
+}
+
+.progressDone {
+  background: #1a9e6e;
+}
+
+/* ── Phase ── */
+
+.phase {
+  font-size: 12px;
+  color: #5b6b82;
+  display: flex;
+  gap: 4px;
+}
+
+.phaseLabel {
+  color: #8896aa;
+}
+
+.queuedReason {
+  font-size: 11px;
+  color: #b7950b;
+  background: #fef9e7;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* ── Error ── */
+
+.taskError {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: #c2413b;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.taskTrace {
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 11px;
+  color: #aab6c8;
+  word-break: break-all;
+}

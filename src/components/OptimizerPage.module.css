@@ -1,0 +1,157 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formPanel,
+.recommendation,
+.chartBlock,
+.trials {
+  background: #fff;
+  border: 1px solid #e3e8f0;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.header,
+.recommendation {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.header h3,
+.recommendation h3,
+.chartBlock h3,
+.trials h3 {
+  margin: 0 0 10px;
+  color: #16233a;
+  font-size: 14px;
+}
+
+.header span {
+  color: #5b6b82;
+  font-size: 12px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.grid3 label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #5b6b82;
+  font-size: 12px;
+}
+
+.grid3 input {
+  height: 32px;
+  border: 1px solid #dde3ec;
+  border-radius: 6px;
+  padding: 0 10px;
+  color: #16233a;
+  font-family: inherit;
+}
+
+.formPanel button,
+.trialRow button {
+  height: 34px;
+  border: 0;
+  border-radius: 6px;
+  background: #2450c8;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.formPanel > button {
+  width: 160px;
+  margin-top: 12px;
+}
+
+.formPanel button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rating {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: #16233a;
+  color: #fff;
+  font-size: 34px;
+  font-weight: 800;
+  flex: 0 0 auto;
+}
+
+.recommendation {
+  justify-content: flex-start;
+}
+
+.recommendation pre,
+.stableRegion {
+  margin: 0 0 8px;
+  padding: 8px;
+  border-radius: 6px;
+  background: #f7f9fc;
+  color: #16233a;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.recommendation p {
+  margin: 0 0 8px;
+  color: #3d4f66;
+  font-size: 12px;
+}
+
+.chartGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.chart {
+  width: 100%;
+  height: 260px;
+}
+
+.trialRow {
+  display: grid;
+  grid-template-columns: 60px 1fr 1fr minmax(160px, 1.4fr);
+  gap: 8px;
+  align-items: center;
+  min-height: 38px;
+  border-top: 1px solid #eef1f6;
+  color: #16233a;
+  font-size: 12px;
+}
+
+.trialRow:first-of-type {
+  border-top: 0;
+}
+
+.trialRow button {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .grid3,
+  .chartGrid,
+  .trialRow {
+    grid-template-columns: 1fr;
+  }
+}

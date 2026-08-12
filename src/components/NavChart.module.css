@@ -1,0 +1,297 @@
+.panel {
+  background: #fff;
+  border: 1px solid #e3e8f0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5b6b82;
+  margin: 0;
+}
+
+.strategyLabel {
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 11px;
+  color: #8896aa;
+}
+
+.chart {
+  flex: 1;
+  min-height: 280px;
+  width: 100%;
+}
+
+.report {
+  border-top: 1px solid #eef1f6;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+.reportHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #3d4f66;
+  margin-bottom: 8px;
+}
+
+.reproBadge {
+  border-radius: 999px;
+  background: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
+}
+
+.metricRow,
+.fingerprintRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.metricKey {
+  color: #5b6b82;
+}
+
+.metricValue,
+.fingerprintValue {
+  color: #16233a;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  word-break: break-all;
+}
+
+.fingerprintGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.checkReport {
+  border-top: 1px solid #eef1f6;
+  margin-top: 12px;
+  padding-top: 10px;
+}
+
+.attribution,
+.comparison {
+  border-top: 1px solid #eef1f6;
+  margin-top: 12px;
+  padding-top: 10px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.checkReportTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: #3d4f66;
+  margin-bottom: 8px;
+}
+
+.checkReportGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.checkReportBlock {
+  border: 1px solid #e3e8f0;
+  border-radius: 6px;
+  padding: 8px;
+  min-width: 0;
+}
+
+.checkReportBlock[data-status="warning"] {
+  border-color: #facc15;
+  background: #fffbeb;
+}
+
+.checkReportBlock[data-status="error"] {
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+.checkReportBlockHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #16233a;
+}
+
+.checkStatus {
+  color: #5b6b82;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 11px;
+}
+
+.checkSummary,
+.checkDetail {
+  color: #5b6b82;
+  font-size: 11px;
+  line-height: 1.45;
+  margin-top: 4px;
+}
+
+.segmented {
+  display: inline-flex;
+  border: 1px solid #dbe4f4;
+  border-radius: 6px;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.segmentButton {
+  height: 26px;
+  min-width: 46px;
+  border: 0;
+  border-right: 1px solid #dbe4f4;
+  background: #fff;
+  color: #46607f;
+  font-size: 12px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.segmentButton:last-child {
+  border-right: 0;
+}
+
+.segmentButton[aria-pressed="true"] {
+  background: #16233a;
+  color: #fff;
+}
+
+.waterfallGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.waterfallGroup {
+  border: 1px solid #e3e8f0;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.waterfallGroupTitle {
+  color: #3d4f66;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.waterfallRow {
+  display: grid;
+  grid-template-columns: minmax(92px, 0.8fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-height: 22px;
+  font-size: 12px;
+}
+
+.waterfallRow[data-status="warning"] {
+  color: #92400e;
+}
+
+.compareInput {
+  width: min(100%, 260px);
+  height: 28px;
+  border: 1px solid #dbe4f4;
+  border-radius: 6px;
+  padding: 0 8px;
+  color: #16233a;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 11px;
+}
+
+.comparisonTable {
+  border: 1px solid #e3e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.comparisonHeader,
+.comparisonRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(88px, 1fr));
+  gap: 0;
+  min-height: 28px;
+  align-items: center;
+}
+
+.comparisonHeader {
+  background: #f5f8fd;
+  color: #46607f;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.comparisonHeader span,
+.comparisonRow span {
+  min-width: 0;
+  padding: 6px 8px;
+  word-break: break-word;
+}
+
+.comparisonRow {
+  border-top: 1px solid #eef1f6;
+  color: #16233a;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 11px;
+}
+
+.comparisonChart {
+  height: 210px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+@media (max-width: 760px) {
+  .checkReportGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .compareInput {
+    width: 100%;
+  }
+}

@@ -1,0 +1,28 @@
+/* Minimal reset — app uses CSS Modules for component styles */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #eef1f5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cdd6e4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
